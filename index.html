@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blue Concrete Rose Estates Hub</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%231e3a8a'/><text x='32' y='42' font-family='Arial' font-size='26' font-weight='700' fill='white' text-anchor='middle'>BR</text></svg>">
+<style>
+html,body{margin:0;height:100%;background:#0f1e4a;font-family:Inter,Segoe UI,Arial,sans-serif}
+#app{position:fixed;inset:0;width:100%;height:100%;border:0;opacity:0;transition:opacity .4s}
+#app.ready{opacity:1}
+#loader{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;gap:18px}
+#loader .badge{width:64px;height:64px;border-radius:16px;background:#1e3a8a;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px;box-shadow:0 8px 24px rgba(0,0,0,.3)}
+#loader .name{font-size:18px;font-weight:600;letter-spacing:.3px}
+#loader .bar{width:180px;height:4px;border-radius:4px;background:rgba(255,255,255,.15);overflow:hidden}
+#loader .bar span{display:block;width:40%;height:100%;background:#60a5fa;border-radius:4px;animation:slide 1.1s ease-in-out infinite}
+#loader.hide{display:none}
+@keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(260%)}}
+</style>
+</head>
+<body>
+<div id="loader"><div class="badge">BR</div><div class="name">Blue Concrete Rose Estates</div><div class="bar"><span></span></div></div>
+<iframe id="app" title="Blue Concrete Rose Estates Hub" allow="clipboard-write; camera; fullscreen" src="https://script.google.com/macros/s/AKfycbzPtd2Ha_9yqVOJ1v3D1CkoPQDcP6yve0P9T7OPmc6qWO9uyNMky19d3QYacMHIfS3O/exec"></iframe>
+<script>
+var f=document.getElementById('app');
+f.addEventListener('load',function(){f.classList.add('ready');document.getElementById('loader').classList.add('hide');});
+</script>
+</body>
+</html>
